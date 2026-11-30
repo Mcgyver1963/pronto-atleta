@@ -1,4 +1,4 @@
-const CACHE = 'pronto-atleta-saltocoach-v1';
+const CACHE = 'pronto-atleta-peso-v1';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
